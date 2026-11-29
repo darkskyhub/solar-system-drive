@@ -7,6 +7,7 @@ LOC={b['slug']:dict(label=b['label'],note=b['note'],maps=b['maps']) for b in D['
 AREA={b['slug']:b['area'] for b in D['boards']}
 VNAME={b['slug']:b['name'] for b in D['boards'] if b.get('name')}
 PHOTO={b['slug']:b.get('photo') for b in D['boards']}
+PHOTO_CREDIT={b['slug']:b.get('photo_credit') for b in D['boards']}
 POS={b['slug']:(b['lat'],b['lon']) for b in D['boards']}
 OBJECTS=[]
 for b in D['boards']:
@@ -17,4 +18,8 @@ for b in D['boards']:
 PLANETS=[]
 for k in D['home_order']:
     h=D['home'][k]; bs=[(b['home_label'],b['slug']) for b in D['boards'] if b['object']==k]
-    PLANETS.append((k,h['name'],h['image'].split('/')[-1],h['distance'],bs))
+    hb=h.get('hero_board')
+    img=('objects/photos/thumbs/%s.svg'%hb) if hb and PHOTO.get(hb) else h['image'].split('/')[-1]
+    PLANETS.append((k,h['name'],img,h['distance'],bs))
+HERO={k:D['home'][k]['hero_board'] for k in D['home_order'] if D['home'][k].get('hero_board') and PHOTO.get(D['home'][k]['hero_board'])}
+HERO_OLD={k:D['home'][k]['image'] for k in HERO}

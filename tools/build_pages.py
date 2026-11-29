@@ -1,6 +1,6 @@
 import re, os, html, json, sys, copy
 sys.path.insert(0,'/workspace/ssd-boards/site-src')
-from data import CREDITS, LOC, AREA, VNAME, OBJECTS, PHOTO
+from data import CREDITS, LOC, AREA, VNAME, OBJECTS, PHOTO, PHOTO_CREDIT
 
 SITE='/workspace/ssd-boards/site'
 B='/solar-system-drive/'
@@ -74,8 +74,13 @@ def page(o):
     q=L['maps']
     mq=q if re.match(r'^-?\d',q) else q
     right+=f'<h2 class="mt-10 {H2}">Where to look</h2><p class="mt-3 text-sm text-muted-foreground">{(f"This is one of {NUMW[len(sibs)]} {title} boards" + (", each near Coonabarabran. " if ob=='saturn' else ". ")) if is_saturn else ""}The board is a large dark blue billboard beside the road. Look for the planet name and the scale distance.</p><ul class="mt-6 {UL}"><li><a href="{maps_url(mq)}" target="_blank" rel="noreferrer" class="{LI_LINK}"><span><span class="block text-foreground">{esc(L["label"])}</span><span class="text-xs text-muted-foreground">{esc(L["note"])}</span></span><span class="inline-flex shrink-0 items-center gap-1 text-xs text-primary">Open in Maps{EXT_SVG}</span></a></li></ul>'
-    photo_src=PHOTO.get(slug) or ('objects/photos/'+slug+'.jpg')
-    right+=f'<figure class="mt-6 overflow-hidden rounded-xl bg-card shadow-[var(--shadow-border)]"><img src="/solar-system-drive/{photo_src}" alt="The {esc(title)} board at {esc(L["label"])}" loading="lazy" class="img-frame w-full object-cover" onerror="this.parentNode.remove()"/><figcaption class="px-4 py-3 text-xs text-muted-foreground">The board at {esc(L["label"])}.</figcaption></figure>'
+    jpg='/solar-system-drive/objects/photos/'+slug+'.jpg'
+    alt_src=('/solar-system-drive/'+PHOTO[slug]) if PHOTO.get(slug) else None
+    # a real .jpg dropped at objects/photos/<slug>.jpg is tried first, then the packaged photo, then the figure is removed
+    onerr=(f"this.onerror=function(){{this.parentNode.remove()}};this.src='{alt_src}'") if alt_src else "this.parentNode.remove()"
+    cred=PHOTO_CREDIT.get(slug)
+    cap=f'The board at {esc(L["label"])}.'+(f' Image: {esc(cred)}.' if cred else '')
+    right+=f'<figure class="mt-6 overflow-hidden rounded-xl bg-card shadow-[var(--shadow-border)]"><img src="{jpg}" alt="The {esc(title)} board at {esc(L["label"])}" loading="lazy" class="img-frame w-full object-cover" onerror="{onerr}"/><figcaption class="px-4 py-3 text-xs text-muted-foreground">{cap}</figcaption></figure>'
     if is_saturn:
         others=''.join(f'<li><a href="/solar-system-drive/objects/{s}/" class="{LI_LINK}"><span class="block text-foreground">{esc(title+", "+n)}</span><span class="inline-flex shrink-0 items-center gap-1 text-xs text-primary">View page{ARROW_R.replace("lucide lucide-arrow-right","lucide lucide-arrow-right size-4 text-muted-foreground")}</span></a></li>' for s,n in [(z,VNAME[z]) for z in sibs] if s!=slug)
         right+=f'<p class="mt-6 text-sm text-muted-foreground">The other {NUMW[len(sibs)-1]} {title} board{'s' if len(sibs)>2 else ''}:</p><ul class="mt-3 {UL}">{others}</ul>'
