@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scale": "1:38,000,000",
- "notes": "Add a board by adding an entry to boards. Add a photo by setting photo to a path or dropping objects/photos/<slug>.jpg. Rebuild with build_site.py.",
+ "notes": "Add a board by adding an entry to boards. Add a photo by setting photo to a path or dropping objects/photos/<slug>.jpg. Rebuild with build_site.py. Board photos: run photo_import.py (reads photo-map.json). A board with photo set shows it on its page, and home.<planet>.hero_board names the board whose photo stands for the planet on the home and journey pages.",
  "home_order": [
   "sun",
   "mercury",
@@ -18,37 +18,44 @@
   "sun": {
    "name": "The Sun",
    "image": "images/sun-board.png",
-   "distance": "Siding Spring Observatory, the AAT dome"
+   "distance": "Siding Spring Observatory, the AAT dome",
+   "hero_board": "sun-siding-spring"
   },
   "mercury": {
    "name": "Mercury",
    "image": "images/mercury.png",
-   "distance": "1.5 km from the Sun"
+   "distance": "1.5 km from the Sun",
+   "hero_board": "mercury-observatory-road"
   },
   "venus": {
    "name": "Venus",
    "image": "images/venus.png",
-   "distance": "2.8 km from the Sun"
+   "distance": "2.8 km from the Sun",
+   "hero_board": "venus-observatory-road"
   },
   "earth": {
    "name": "Earth & Moon",
    "image": "images/earth.png",
-   "distance": "3.9 km from the Sun"
+   "distance": "3.9 km from the Sun",
+   "hero_board": "earth-observatory-road"
   },
   "mars": {
    "name": "Mars",
    "image": "images/mars.png",
-   "distance": "6 km from the Sun"
+   "distance": "6 km from the Sun",
+   "hero_board": "mars-timor-road"
   },
   "jupiter": {
    "name": "Jupiter",
    "image": "images/jupiter.png",
-   "distance": "20 km from the Sun"
+   "distance": "20 km from the Sun",
+   "hero_board": "jupiter-timor-road"
   },
   "saturn": {
    "name": "Saturn",
    "image": "images/saturn.png",
-   "distance": "37 km from the Sun"
+   "distance": "37 km from the Sun",
+   "hero_board": "saturn-newell-north"
   },
   "uranus": {
    "name": "Uranus",
@@ -58,12 +65,14 @@
   "neptune": {
    "name": "Neptune",
    "image": "images/neptune.png",
-   "distance": "118 km from the Sun"
+   "distance": "118 km from the Sun",
+   "hero_board": "neptune-gunnedah"
   },
   "pluto": {
    "name": "Pluto",
    "image": "images/pluto.png",
-   "distance": "156 km from the Sun"
+   "distance": "156 km from the Sun",
+   "hero_board": "pluto-dubbo"
   }
  },
  "objects": {
@@ -866,9 +875,10 @@
     "Dubbo is the largest regional city on the southern approach, on the Macquarie River. It is home to Taronga Western Plains Zoo.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
-   "photo": null,
+   "photo": "objects/photos/pluto-dubbo.svg",
    "status": "existing",
-   "home_label": "Dubbo"
+   "home_label": "Dubbo",
+   "photo_credit": null
   },
   {
    "slug": "pluto-birriwa-gulgong",
@@ -934,9 +944,10 @@
     "Gunnedah is a regional town on the Namoi River, in the heart of the Liverpool Plains grain and cattle country. The Gunnedah Rural Museum is close to the Oxley Highway.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
-   "photo": null,
+   "photo": "objects/photos/neptune-gunnedah.svg",
    "status": "existing",
-   "home_label": "Gunnedah"
+   "home_label": "Gunnedah",
+   "photo_credit": null
   },
   {
    "slug": "neptune-bellata",
@@ -1104,9 +1115,10 @@
     "The Newell Highway is the main north to south freight route through inland New South Wales. North of Coonabarabran it heads towards the Pilliga forest and Narrabri, home of the CSIRO Australia Telescope Compact Array.",
     "This rest area sits close to town, so it makes an easy stop on the way in or out of Coonabarabran."
    ],
-   "photo": null,
+   "photo": "objects/photos/saturn-newell-north.svg",
    "status": "existing",
-   "home_label": "Oxley / Newell Highway rest area"
+   "home_label": "Oxley / Newell Highway rest area",
+   "photo_credit": null
   },
   {
    "slug": "saturn-newell-south",
@@ -1138,9 +1150,10 @@
     "Timor Road runs west from Coonabarabran towards Warrumbungle National Park and Siding Spring Observatory. Every route on the Drive ends up on it.",
     "The Warrumbungle area holds Australia’s first International Dark Sky Park, recognised in 2016. Skies here are among the darkest in the country."
    ],
-   "photo": null,
+   "photo": "objects/photos/jupiter-timor-road.svg",
    "status": "existing",
-   "home_label": "Timor Road, west of Coonabarabran"
+   "home_label": "Timor Road, west of Coonabarabran",
+   "photo_credit": "Google Maps"
   },
   {
    "slug": "mars-timor-road",
@@ -1155,9 +1168,10 @@
     "This stretch of Timor Road is west of Coonabarabran, between the town and the Warrumbungle Range. The inner worlds are close together here, so Earth, Venus and Mercury follow within a few kilometres.",
     "The Warrumbungle area holds Australia’s first International Dark Sky Park, recognised in 2016."
    ],
-   "photo": null,
+   "photo": "objects/photos/mars-timor-road.svg",
    "status": "existing",
-   "home_label": "Timor Road"
+   "home_label": "Timor Road",
+   "photo_credit": "Google Maps"
   },
   {
    "slug": "earth-observatory-road",
@@ -1172,9 +1186,10 @@
     "Observatory Road leaves Timor Road and climbs towards Siding Spring Observatory. It is narrow and winding in places, so drive slowly and watch for wildlife at dawn and dusk.",
     "The observatory sits inside the Warrumbungle area, home to Australia’s first International Dark Sky Park."
    ],
-   "photo": null,
+   "photo": "objects/photos/earth-observatory-road.svg",
    "status": "existing",
-   "home_label": "Observatory Road"
+   "home_label": "Observatory Road",
+   "photo_credit": "Google Maps"
   },
   {
    "slug": "venus-observatory-road",
@@ -1189,9 +1204,10 @@
     "This is the final climb to Siding Spring Observatory. The road is narrow and winding, and caravans are not advised.",
     "Pull off carefully, as the verge is limited. Mercury and the Sun are only a short distance further on."
    ],
-   "photo": null,
+   "photo": "objects/photos/venus-observatory-road.svg",
    "status": "existing",
-   "home_label": "Observatory Road"
+   "home_label": "Observatory Road",
+   "photo_credit": "Google Maps"
   },
   {
    "slug": "mercury-observatory-road",
@@ -1206,9 +1222,10 @@
     "Mercury is the last billboard before the observatory. It stands close to the boom gate at the top of Observatory Road.",
     "From here it is a short walk or drive to the AAT dome, which stands in for the Sun."
    ],
-   "photo": null,
+   "photo": "objects/photos/mercury-observatory-road.svg",
    "status": "existing",
-   "home_label": "Observatory Road"
+   "home_label": "Observatory Road",
+   "photo_credit": null
   },
   {
    "slug": "sun-siding-spring",
@@ -1223,9 +1240,10 @@
     "Siding Spring Observatory is about 28 km west of Coonabarabran. It is run by the Australian National University and is one of the largest optical astronomy sites in Australia.",
     "The Anglo-Australian Telescope, with its 3.9 m mirror, has been working here since 1974. Opening arrangements at the observatory change, so check before you travel."
    ],
-   "photo": null,
+   "photo": "objects/photos/sun-siding-spring.svg",
    "status": "existing",
-   "home_label": "Siding Spring Observatory"
+   "home_label": "Siding Spring Observatory",
+   "photo_credit": null
   }
  ],
  "credits": {
