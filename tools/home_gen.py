@@ -27,7 +27,7 @@ CSS=("@media (prefers-reduced-motion:no-preference){.home-chev{transition:transf
 
 CARD='rounded-xl bg-card shadow-[var(--shadow-border)]'
 def planet_row(k,name,img,dist,bs):
-    thumb=el('img','home-thumb shrink-0 rounded-lg object-cover img-frame',src=B('images/'+img),alt='',width='60',height='60',loading='lazy')
+    thumb=el('img','home-thumb shrink-0 rounded-lg object-cover img-frame',src=B(img if img.startswith('objects/') else 'images/'+img),alt='',width='60',height='60',loading='lazy')
     title=el('span','min-w-0 flex-1',el('span','block font-display text-3xl tracking-[0.08em]',name),
              el('span','block text-sm text-muted-foreground',dist+(' · %d boards'%len(bs) if len(bs)>1 else '')))
     if len(bs)==1:
