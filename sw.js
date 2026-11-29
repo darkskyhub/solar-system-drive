@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261129c";
+const CACHE = "solar-system-drive-v20261129d";
 
 const SHELL = [
   "",
@@ -40,6 +40,15 @@ const SHELL = [
   "objects/uranus-wee-waa",
   "objects/uranus-tooraweenah",
   "objects/uranus-ulan",
+  "objects/photos/thumbs/pluto-dubbo.svg",
+  "objects/photos/thumbs/neptune-gunnedah.svg",
+  "objects/photos/thumbs/saturn-newell-north.svg",
+  "objects/photos/thumbs/jupiter-timor-road.svg",
+  "objects/photos/thumbs/mars-timor-road.svg",
+  "objects/photos/thumbs/earth-observatory-road.svg",
+  "objects/photos/thumbs/venus-observatory-road.svg",
+  "objects/photos/thumbs/mercury-observatory-road.svg",
+  "objects/photos/thumbs/sun-siding-spring.svg",
   "park",
   "country",
   "tips",
@@ -68,16 +77,16 @@ const STATIC_FILES = [
   "images/aat-day.jpg",
   "images/aat-night.png",
   "images/aat-guests.png",
-  "images/pluto.png",
-  "images/neptune.png",
+  "objects/photos/pluto-dubbo.svg",
+  "objects/photos/neptune-gunnedah.svg",
   "images/uranus.png",
-  "images/saturn.png",
-  "images/jupiter.png",
-  "images/mars.png",
-  "images/earth.png",
-  "images/venus.png",
-  "images/mercury.png",
-  "images/sun-board.png",
+  "objects/photos/saturn-newell-north.svg",
+  "objects/photos/jupiter-timor-road.svg",
+  "objects/photos/mars-timor-road.svg",
+  "objects/photos/earth-observatory-road.svg",
+  "objects/photos/venus-observatory-road.svg",
+  "objects/photos/mercury-observatory-road.svg",
+  "objects/photos/sun-siding-spring.svg",
 ];
 
 function scopeUrl() {
