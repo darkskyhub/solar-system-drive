@@ -953,19 +953,19 @@
   {
    "slug": "neptune-bellata",
    "object": "neptune",
-   "name": "Bellata",
-   "label": "Bellata",
-   "note": "Newell Highway, north of Narrabri",
-   "maps": "Neptune Solar System Drive Bellata NSW",
-   "lat": -29.9157,
-   "lon": 149.7913,
+   "name": "Pilliga Forest Sir William Bridges rest area",
+   "label": "Pilliga Forest Sir William Bridges rest area",
+   "note": "Newell Highway, Pilliga Forest",
+   "maps": "-30.494666,149.636628",
+   "lat": -30.494666,
+   "lon": 149.636628,
    "area": [
-    "Bellata is a small village on the Newell Highway between Narrabri and Moree, in broad cropping country.",
+    "The Sir William Bridges Rest Area is on the Newell Highway in the Pilliga Forest, between Narrabri and Coonabarabran.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
    "photo": null,
    "status": "existing",
-   "home_label": "Bellata"
+   "home_label": "Pilliga Forest Sir William Bridges rest area"
   },
   {
    "slug": "neptune-gilgandra",
@@ -987,31 +987,31 @@
   {
    "slug": "neptune-gulgong",
    "object": "neptune",
-   "name": "Gulgong",
-   "label": "Gulgong",
-   "note": "On the Mudgee approach, in the town",
-   "maps": "Neptune Solar System Drive Gulgong NSW",
-   "lat": -32.3625,
-   "lon": 149.5335,
+   "name": "Coolah",
+   "label": "Coolah",
+   "note": "Jorrock Park, Coolah",
+   "maps": "-31.828191,149.714874",
+   "lat": -31.828191,
+   "lon": 149.714874,
    "area": [
-    "Gulgong is a gold rush town with a well-kept historic main street. Its streetscape appeared on the Australian ten dollar note from 1966.",
+    "Coolah is a town on the Warrumbungle Way, in the Warrumbungle Shire. The board is at Jorrock Park.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
    "photo": null,
    "status": "existing",
-   "home_label": "Gulgong"
+   "home_label": "Coolah"
   },
   {
    "slug": "uranus-coolah",
    "object": "uranus",
    "name": "Weetaliba",
    "label": "Weetaliba",
-   "note": "On the Warrumbungle Way, halfway between Coolah and Binnaway",
+   "note": "On the Warrumbungle Way between Coolah and Binnaway",
    "maps": "Uranus Solar System Drive Weetaliba NSW",
    "lat": -31.643,
    "lon": 149.583,
    "area": [
-    "Weetaliba is a rural locality in the Warrumbungle Shire, on the Warrumbungle Way about halfway between Coolah and Binnaway.",
+    "Weetaliba is a rural locality in the Warrumbungle Shire, on the Warrumbungle Way between Coolah and Binnaway.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
    "photo": "objects/photos/uranus-coolah.svg",
@@ -1022,70 +1022,70 @@
   {
    "slug": "uranus-nombi",
    "object": "uranus",
-   "name": "Nombi",
-   "label": "Nombi",
+   "name": "Rocky Glen/Goolhi",
+   "label": "Rocky Glen/Goolhi",
    "note": "Oxley Highway at Goolhi Road",
    "maps": "Uranus Solar System Drive Nombi NSW",
-   "lat": -31.1818,
-   "lon": 149.7512,
+   "lat": -31.1095,
+   "lon": 149.7255,
    "area": [
-    "Nombi is farming country on the Oxley Highway, on the way between Coonabarabran and Gunnedah. The highway is the main road across the northern plains.",
+    "Rocky Glen and Goolhi are farming country on the Oxley Highway, on the way between Coonabarabran and Gunnedah. The highway is the main road across the northern plains.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
    "photo": null,
    "status": "existing",
-   "home_label": "Nombi"
+   "home_label": "Rocky Glen/Goolhi"
   },
   {
    "slug": "uranus-wee-waa",
    "object": "uranus",
-   "name": "Wee Waa",
-   "label": "Wee Waa",
-   "note": "On the northern approach, in the town",
+   "name": "Pilliga Forest Yamminba rest stop",
+   "label": "Pilliga Forest Yamminba rest stop",
+   "note": "Newell Highway, Yamminba Rest Area",
    "maps": "Uranus Solar System Drive Wee Waa NSW",
-   "lat": -30.2242,
-   "lon": 149.4402,
+   "lat": -30.8541,
+   "lon": 149.4571,
    "area": [
-    "Wee Waa is a cotton-growing town on the Namoi River, about 50 km west of Narrabri. The Australia Telescope Compact Array, a CSIRO radio observatory, is near Narrabri.",
+    "Yamminba Rest Area is on the Newell Highway in the Pilliga Forest, between Narrabri and Coonabarabran.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
    "photo": null,
    "status": "existing",
-   "home_label": "Wee Waa"
+   "home_label": "Pilliga Forest Yamminba rest stop"
   },
   {
    "slug": "uranus-tooraweenah",
    "object": "uranus",
-   "name": "Tooraweenah",
-   "label": "Tooraweenah",
+   "name": "Tooraweenah Rest Area",
+   "label": "Tooraweenah Rest Area",
    "note": "Near Hickeys Falls",
    "maps": "Uranus Solar System Drive Tooraweenah NSW",
-   "lat": -31.4403,
-   "lon": 148.9094,
+   "lat": -31.4692,
+   "lon": 148.9207,
    "area": [
-    "Tooraweenah is a village at the southern edge of the Warrumbungle Range, with Hickeys Falls nearby. Take care on the walking tracks and keep to the marked paths.",
+    "Tooraweenah Rest Area is on the Newell Highway at Tooraweenah, a village at the southern edge of the Warrumbungle Range, with Hickeys Falls nearby. Take care on the walking tracks and keep to the marked paths.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
    "photo": null,
    "status": "existing",
-   "home_label": "Tooraweenah"
+   "home_label": "Tooraweenah Rest Area"
   },
   {
    "slug": "uranus-ulan",
    "object": "uranus",
-   "name": "Ulan",
-   "label": "Ulan",
-   "note": "On the Mudgee approach, in the village",
-   "maps": "Uranus Solar System Drive Ulan NSW",
-   "lat": -32.2805,
-   "lon": 149.7427,
+   "name": "Mollyan",
+   "label": "Mollyan",
+   "note": "Coonabarabran Road and Mollyan Road intersection",
+   "maps": "-31.595693,149.2209003",
+   "lat": -31.595693,
+   "lon": 149.2209,
    "area": [
-    "Ulan is a small village north-east of Mudgee, in coal mining country. Heavy trucks use the road, so take care when pulling over.",
+    "Mollyan is a rural locality west of Binnaway. The board is at the intersection of Coonabarabran Road and Mollyan Road.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
    "photo": null,
    "status": "existing",
-   "home_label": "Ulan"
+   "home_label": "Mollyan"
   },
   {
    "slug": "saturn-binnaway-road",
