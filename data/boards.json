@@ -60,7 +60,8 @@
   "uranus": {
    "name": "Uranus",
    "image": "images/uranus.png",
-   "distance": "76 km from the Sun"
+   "distance": "76 km from the Sun",
+   "hero_board": "uranus-coolah"
   },
   "neptune": {
    "name": "Neptune",
@@ -1003,19 +1004,20 @@
   {
    "slug": "uranus-coolah",
    "object": "uranus",
-   "name": "Coolah",
-   "label": "Coolah",
-   "note": "On the Coolah route, in the town",
-   "maps": "Uranus Solar System Drive Coolah NSW",
-   "lat": -31.823,
-   "lon": 149.7205,
+   "name": "Weetaliba",
+   "label": "Weetaliba",
+   "note": "On the Warrumbungle Way, halfway between Coolah and Binnaway",
+   "maps": "Uranus Solar System Drive Weetaliba NSW",
+   "lat": -31.643,
+   "lon": 149.583,
    "area": [
-    "Coolah is a small town in the Warrumbungle Shire, at the foot of Coolah Tops National Park, a high basalt plateau with snow gum forest and waterfalls.",
+    "Weetaliba is a rural locality in the Warrumbungle Shire, on the Warrumbungle Way about halfway between Coolah and Binnaway.",
     "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
    ],
-   "photo": null,
+   "photo": "objects/photos/uranus-coolah.svg",
    "status": "existing",
-   "home_label": "Coolah"
+   "home_label": "Weetaliba",
+   "photo_credit": null
   },
   {
    "slug": "uranus-nombi",

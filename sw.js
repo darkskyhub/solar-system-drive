@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261129d";
+const CACHE = "solar-system-drive-v20261129e";
 
 const SHELL = [
   "",
@@ -49,6 +49,7 @@ const SHELL = [
   "objects/photos/thumbs/venus-observatory-road.svg",
   "objects/photos/thumbs/mercury-observatory-road.svg",
   "objects/photos/thumbs/sun-siding-spring.svg",
+  "objects/photos/thumbs/uranus-coolah.svg",
   "park",
   "country",
   "tips",
@@ -79,7 +80,7 @@ const STATIC_FILES = [
   "images/aat-guests.png",
   "objects/photos/pluto-dubbo.svg",
   "objects/photos/neptune-gunnedah.svg",
-  "images/uranus.png",
+  "objects/photos/uranus-coolah.svg",
   "objects/photos/saturn-newell-north.svg",
   "objects/photos/jupiter-timor-road.svg",
   "objects/photos/mars-timor-road.svg",
