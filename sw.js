@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261129a";
+const CACHE = "solar-system-drive-v20261129b";
 
 const SHELL = [
   "",
