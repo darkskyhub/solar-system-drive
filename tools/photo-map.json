@@ -1,0 +1,11 @@
+{
+ "earth.jpg": {"slug": "earth-observatory-road", "credit": "Google Maps", "crop": [0, 0, 1, 0.9]},
+ "jupiter.jpg": {"slug": "jupiter-timor-road", "credit": "Google Maps"},
+ "mars.jpg": {"slug": "mars-timor-road", "credit": "Google Maps"},
+ "Mercury.jpg": {"slug": "mercury-observatory-road", "credit": null},
+ "venus.jpg": {"slug": "venus-observatory-road", "credit": "Google Maps", "crop": [0, 0.165, 1, 0.85]},
+ "Sun_at_SidingSpring.jpg": {"slug": "sun-siding-spring", "credit": null},
+ "saturn_NorthCoonabarabranNewellhwy.jpg": {"slug": "saturn-newell-north", "credit": null},
+ "NeptuneGunnedah.jpg": {"slug": "neptune-gunnedah", "credit": null},
+ "pluto_dubbo.jpg": {"slug": "pluto-dubbo", "credit": null}
+}

@@ -1,0 +1,1391 @@
+{
+ "version": 1,
+ "scale": "1:38,000,000",
+ "notes": "Add a board by adding an entry to boards. Add a photo by setting photo to a path or dropping objects/photos/<slug>.jpg. Rebuild with build_site.py. Board photos: run photo_import.py (reads photo-map.json). A board with photo set shows it on its page, and home.<planet>.hero_board names the board whose photo stands for the planet on the home and journey pages.",
+ "home_order": [
+  "sun",
+  "mercury",
+  "venus",
+  "earth",
+  "mars",
+  "jupiter",
+  "saturn",
+  "uranus",
+  "neptune",
+  "pluto"
+ ],
+ "home": {
+  "sun": {
+   "name": "The Sun",
+   "image": "images/sun-board.png",
+   "distance": "Siding Spring Observatory, the AAT dome",
+   "hero_board": "sun-siding-spring"
+  },
+  "mercury": {
+   "name": "Mercury",
+   "image": "images/mercury.png",
+   "distance": "1.5 km from the Sun",
+   "hero_board": "mercury-observatory-road"
+  },
+  "venus": {
+   "name": "Venus",
+   "image": "images/venus.png",
+   "distance": "2.8 km from the Sun",
+   "hero_board": "venus-observatory-road"
+  },
+  "earth": {
+   "name": "Earth & Moon",
+   "image": "images/earth.png",
+   "distance": "3.9 km from the Sun",
+   "hero_board": "earth-observatory-road"
+  },
+  "mars": {
+   "name": "Mars",
+   "image": "images/mars.png",
+   "distance": "6 km from the Sun",
+   "hero_board": "mars-timor-road"
+  },
+  "jupiter": {
+   "name": "Jupiter",
+   "image": "images/jupiter.png",
+   "distance": "20 km from the Sun",
+   "hero_board": "jupiter-timor-road"
+  },
+  "saturn": {
+   "name": "Saturn",
+   "image": "images/saturn.png",
+   "distance": "37 km from the Sun",
+   "hero_board": "saturn-newell-north"
+  },
+  "uranus": {
+   "name": "Uranus",
+   "image": "images/uranus.png",
+   "distance": "76 km from the Sun"
+  },
+  "neptune": {
+   "name": "Neptune",
+   "image": "images/neptune.png",
+   "distance": "118 km from the Sun",
+   "hero_board": "neptune-gunnedah"
+  },
+  "pluto": {
+   "name": "Pluto",
+   "image": "images/pluto.png",
+   "distance": "156 km from the Sun",
+   "hero_board": "pluto-dubbo"
+  }
+ },
+ "objects": {
+  "pluto": {
+   "title": "Pluto",
+   "short": "Pluto",
+   "kicker": "The dwarf planet at the edge",
+   "kind": "Dwarf planet (reclassified 2006)",
+   "au": "39.5 AU (5.9 billion km)",
+   "diameter": "2,377 km",
+   "orbit": "248 Earth years",
+   "moons": "5 known, including Charon",
+   "model": "6.3 cm",
+   "drive": "156 km from the Sun",
+   "found": "1930, by Clyde Tombaugh",
+   "lead": "Pluto was the ninth planet for 76 years and is now the best known dwarf planet. Its heart-shaped plain of nitrogen ice was a surprise to the team that flew past it in 2015.",
+   "what": [
+    "Pluto is a small world of rock and ice in the Kuiper Belt, a ring of icy bodies beyond Neptune. It has a thin atmosphere of nitrogen and layers of haze, and mountains of water ice as high as 3.5 km.",
+    "Its largest moon, Charon, is about half Pluto’s width, so the two circle a point in the space between them. Pluto has five known moons: Charon, Styx, Nix, Kerberos and Hydra. Its orbit is stretched, and it ranges from 29.7 to 49.3 AU from the Sun."
+   ],
+   "missions": [
+    [
+     "New Horizons",
+     "Launched 19 January 2006 on an Atlas V 551 from Cape Canaveral, Florida. Flew past Pluto on 14 July 2015, passing about 12,500 km above the surface, then visited the Kuiper Belt object Arrokoth on 1 January 2019. It is still travelling outward and is about 66 AU from the Sun."
+    ],
+    [
+     "Hubble Space Telescope",
+     "Launched 24 April 1990 on Space Shuttle Discovery. Discovered Nix and Hydra in 2005, Kerberos in 2011 and Styx in 2012, and made the first rough maps of Pluto’s surface."
+    ]
+   ],
+   "feat": "New Horizons",
+   "feat_rocket": "Atlas V 551",
+   "history": [
+    [
+     "18 February 1930",
+     "Clyde Tombaugh finds Pluto at Lowell Observatory in Arizona. An 11 year old girl in Oxford, Venetia Burney, suggests the name."
+    ],
+    [
+     "1978",
+     "James Christy discovers Charon."
+    ],
+    [
+     "2005",
+     "Hubble finds two more moons, Nix and Hydra."
+    ],
+    [
+     "24 August 2006",
+     "The International Astronomical Union creates the class of dwarf planets, with Pluto as the first example."
+    ],
+    [
+     "14 July 2015",
+     "New Horizons flies past Pluto and sends back the first close pictures."
+    ],
+    [
+     "1 January 2019",
+     "New Horizons visits Arrokoth, the most distant object explored up close."
+    ]
+   ],
+   "matters": [
+    "Pluto showed that the outer solar system is not empty. It is the best known member of the Kuiper Belt, home to many small icy worlds and the source of some comets.",
+    "Its size is why it was reclassified, but its geology is active and varied. Plains of nitrogen ice are still being reshaped, which was unexpected for a world so far from the Sun."
+   ],
+   "real": "39.5 AU on average, about 5.9 billion km. Sunlight takes about 5 hours and 30 minutes to reach Pluto.",
+   "scale": "156 km from the Sun on the Drive (the scale asks for 155.5 km). Each Pluto board stands in a different town on its own route, so road distances vary.",
+   "images": {
+    "hero": "pluto-hero",
+    "craft": "newhorizons-craft",
+    "rocket": "newhorizons-rocket"
+   }
+  },
+  "neptune": {
+   "title": "Neptune",
+   "short": "Neptune",
+   "kicker": "The windy ice giant",
+   "kind": "Ice giant",
+   "au": "30.1 AU (4.5 billion km)",
+   "diameter": "49,244 km",
+   "orbit": "165 Earth years",
+   "moons": "16 known (NASA)",
+   "model": "1.3 m",
+   "drive": "118 km from the Sun",
+   "found": "1846, by maths and then a telescope",
+   "lead": "Neptune was the first planet found by calculation before anyone saw it. It is the most distant planet from the Sun, and it has supersonic winds.",
+   "what": [
+    "Neptune is an ice giant, a little smaller than Uranus but denser. Methane in its atmosphere gives it a deep blue colour. Winds reach about 2,000 km/h, the fastest measured on any planet.",
+    "Its largest moon, Triton, orbits backwards, which suggests it was captured from elsewhere. Voyager 2 saw geysers of nitrogen on Triton. Neptune has 16 known moons and five main rings."
+   ],
+   "missions": [
+    [
+     "Voyager 2",
+     "Launched 20 August 1977 on a Titan IIIE-Centaur from Cape Canaveral, Florida. Flew past Neptune on 25 August 1989, passing about 5,000 km above the cloud tops. It found the Great Dark Spot, six new moons and the ring arcs, and it remains the only spacecraft to visit."
+    ],
+    [
+     "Hubble Space Telescope",
+     "Launched 24 April 1990 on Space Shuttle Discovery. Showed in 1994 that the Great Dark Spot had gone, and in 2013 found the small moon Hippocamp."
+    ],
+    [
+     "James Webb Space Telescope",
+     "Launched 25 December 2021 on an Ariane 5 from Kourou, French Guiana. Its 2022 image of Neptune showed the rings more clearly than at any time since Voyager 2."
+    ]
+   ],
+   "feat": "Voyager 2",
+   "feat_rocket": "Titan IIIE-Centaur",
+   "history": [
+    [
+     "1846",
+     "Urbain Le Verrier calculates where an unseen planet must be to explain Uranus’s orbit. John Couch Adams has made a similar calculation."
+    ],
+    [
+     "23 September 1846",
+     "Johann Galle and Heinrich d’Arrest find Neptune at the Berlin Observatory, within a degree of Le Verrier’s prediction."
+    ],
+    [
+     "10 October 1846",
+     "William Lassell discovers Triton."
+    ],
+    [
+     "1989",
+     "Voyager 2 flies past and shows Neptune’s storms, rings and the geysers of Triton."
+    ],
+    [
+     "1994",
+     "Hubble finds the Great Dark Spot has vanished and new storms have formed."
+    ],
+    [
+     "2011",
+     "Neptune completes its first full orbit since discovery."
+    ]
+   ],
+   "matters": [
+    "Neptune showed that physics could point to a planet nobody had seen. The same method is now used to look for planets around other stars.",
+    "Planets of this size are common around other stars, so Uranus and Neptune are the closest examples we have. Only one spacecraft, Voyager 2, has ever visited either of them."
+   ],
+   "real": "30.1 AU on average, about 4.5 billion km. Sunlight takes about 4 hours and 10 minutes to reach Neptune.",
+   "scale": "118 km from the Sun on the Drive (the scale asks for 118.5 km). Each Neptune board stands in a different town on its own route, so road distances vary.",
+   "images": {
+    "hero": "neptune-hero",
+    "craft": "voyager-craft",
+    "rocket": "voyager-rocket"
+   }
+  },
+  "uranus": {
+   "title": "Uranus",
+   "short": "Uranus",
+   "kicker": "The tilted ice giant",
+   "kind": "Ice giant",
+   "au": "19.2 AU (2.9 billion km)",
+   "diameter": "50,724 km",
+   "orbit": "84 Earth years",
+   "moons": "29 known (NASA, August 2026)",
+   "model": "1.3 m",
+   "drive": "76 km from the Sun",
+   "found": "1781, by William Herschel",
+   "lead": "Uranus is the planet that rolls on its side. It was the first planet found with a telescope, and only one spacecraft, Voyager 2, has ever visited it.",
+   "what": [
+    "Uranus is an ice giant. Under a hazy blue-green atmosphere of hydrogen, helium and methane lies a hot, dense fluid of water, ammonia and methane. It is the coldest planet, with a recorded minimum near minus 224 degrees Celsius.",
+    "Its axis is tipped by about 98 degrees, so it spins almost on its side. Each pole gets about 42 years of sunlight followed by 42 years of darkness, and each season lasts about 21 years. Uranus has 13 known rings and 29 known moons, most named for characters in works by Shakespeare and Alexander Pope."
+   ],
+   "missions": [
+    [
+     "Voyager 2",
+     "Launched 20 August 1977 on a Titan IIIE-Centaur from Cape Canaveral, Florida. Flew past Uranus on 24 January 1986, passing about 81,500 km above the cloud tops. It found ten new moons and two new rings, and it remains the only spacecraft to visit."
+    ],
+    [
+     "Hubble Space Telescope",
+     "Launched 24 April 1990 on Space Shuttle Discovery. Has followed the seasons on Uranus, and in 2003 found the small moon Mab."
+    ],
+    [
+     "James Webb Space Telescope",
+     "Launched 25 December 2021 on an Ariane 5 from Kourou, French Guiana. Its infrared images of Uranus show the rings and several moons in fine detail."
+    ],
+    [
+     "Uranus Orbiter and Probe",
+     "A proposal only. The 2022 United States planetary science decadal survey ranked it as the top priority for a new large mission. It has not been approved."
+    ]
+   ],
+   "feat": "Voyager 2",
+   "feat_rocket": "Titan IIIE-Centaur",
+   "history": [
+    [
+     "13 March 1781",
+     "William Herschel spots Uranus from Bath, England. He first takes it for a comet."
+    ],
+    [
+     "1787",
+     "Herschel finds the two largest moons, Titania and Oberon."
+    ],
+    [
+     "1851",
+     "William Lassell discovers Ariel and Umbriel."
+    ],
+    [
+     "1948",
+     "Gerard Kuiper discovers Miranda, a moon with startling cliffs and grooves."
+    ],
+    [
+     "1977",
+     "Astronomers find Uranus has rings when it dims a background star."
+    ],
+    [
+     "1986",
+     "Voyager 2 flies past and gives the only close-up view so far."
+    ]
+   ],
+   "matters": [
+    "Uranus was the first planet found that the ancients did not know, and it showed that the solar system was bigger than anyone had thought. Its odd tilt probably came from a giant impact early in its history.",
+    "Planets of this size are common around other stars, so Uranus and Neptune are the closest examples we have. Only one spacecraft, Voyager 2, has ever visited either of them."
+   ],
+   "real": "19.2 AU on average, about 2.9 billion km. Sunlight takes about 2 hours and 40 minutes to reach Uranus.",
+   "scale": "76 km from the Sun on the Drive (the scale asks for 75.6 km). Each Uranus board stands in a different town on its own route, so road distances vary.",
+   "images": {
+    "hero": "uranus-hero",
+    "craft": "voyager-craft",
+    "rocket": "voyager-rocket"
+   }
+  },
+  "saturn": {
+   "title": "Saturn",
+   "short": "Saturn",
+   "kicker": "The jewel of the solar system",
+   "kind": "Gas giant",
+   "au": "9.5 AU (1.4 billion km)",
+   "diameter": "120,536 km (equator)",
+   "orbit": "29.5 Earth years",
+   "moons": "293 confirmed (NASA, August 2026)",
+   "model": "3.2 m",
+   "drive": "37 km from the Sun",
+   "found": "Known since ancient times",
+   "lead": "Saturn is the second largest planet and the least dense. It would float in water, if there were a bath big enough. Its rings are mostly water ice, from dust grains to house-sized blocks.",
+   "what": [
+    "Saturn is a gas giant made mostly of hydrogen and helium, about nine and a half times as far from the Sun as Earth. A day lasts about 10.7 hours, and a year takes 29.5 Earth years.",
+    "The main rings stretch hundreds of thousands of kilometres across, yet in places they are only about ten metres thick. Saturn has 293 confirmed moons, more than any other planet. Titan is bigger than Mercury and has a thick atmosphere. Enceladus sprays water from its south pole into space."
+   ],
+   "missions": [
+    [
+     "Cassini-Huygens",
+     "Launched 15 October 1997 on a Titan IVB/Centaur from Cape Canaveral, Florida. Entered orbit around Saturn on 1 July 2004. The Huygens probe landed on Titan on 14 January 2005. Cassini ended with a planned dive into Saturn on 15 September 2017."
+    ],
+    [
+     "Voyager 2",
+     "Launched 20 August 1977 on a Titan IIIE-Centaur. Passed Saturn on 26 August 1981."
+    ],
+    [
+     "Voyager 1",
+     "Launched 5 September 1977 on a Titan IIIE-Centaur. Passed Saturn on 12 November 1980."
+    ],
+    [
+     "Pioneer 11",
+     "Launched 5 April 1973 on an Atlas-Centaur. The first spacecraft to visit Saturn, on 1 September 1979."
+    ]
+   ],
+   "feat": "Cassini-Huygens",
+   "feat_rocket": "Titan IVB/Centaur",
+   "history": [
+    [
+     "Antiquity",
+     "Saturn is one of the five planets visible to the naked eye and has been watched for thousands of years."
+    ],
+    [
+     "1610",
+     "Galileo sees odd “ears” on either side of the planet through an early telescope."
+    ],
+    [
+     "1655",
+     "Christiaan Huygens works out that Saturn has a ring, and discovers its largest moon, Titan."
+    ],
+    [
+     "1675",
+     "Giovanni Cassini sees the gap in the rings that now carries his name."
+    ],
+    [
+     "1979 to 1981",
+     "Pioneer 11 and the two Voyagers fly past and show the rings in fine detail."
+    ],
+    [
+     "2004 to 2017",
+     "Cassini-Huygens studies Saturn for 13 years and lands a probe on Titan."
+    ]
+   ],
+   "matters": [
+    "Saturn gives its name to Saturday, and to the Roman god of agriculture. For most of history it marked the edge of the known solar system.",
+    "Two of its moons are leading places to look for the conditions for life. Enceladus has a salty ocean under its ice, and Titan has lakes and seas of liquid methane and ethane. The rings are also a natural laboratory for how discs of material form moons and planets."
+   ],
+   "real": "9.5 AU, about 1.4 billion km. Sunlight takes about 80 minutes to reach Saturn.",
+   "scale": "37 km from the Sun on the Drive (the scale asks for 37.4 km).",
+   "images": {
+    "hero": "saturn-hero",
+    "craft": "saturn-craft",
+    "rocket": "saturn-rocket"
+   }
+  },
+  "jupiter": {
+   "title": "Jupiter",
+   "short": "Jupiter",
+   "kicker": "King of the planets",
+   "kind": "Gas giant",
+   "au": "5.2 AU (778 million km)",
+   "diameter": "139,820 km (mean)",
+   "orbit": "11.86 Earth years",
+   "moons": "115 recognised (NASA, April 2026)",
+   "model": "3.7 m",
+   "drive": "20 km from the Sun",
+   "found": "Known since ancient times",
+   "lead": "Jupiter is the largest planet. More than 1,300 Earths would fit inside it. Its Great Red Spot is a storm wider than Earth that people have watched for well over a century.",
+   "what": [
+    "Jupiter is a gas giant made mostly of hydrogen and helium. It spins once in about ten hours, the fastest of any planet, and takes 11.86 Earth years to orbit the Sun.",
+    "It has a faint ring system and a powerful magnetic field. Its four largest moons are Io, Europa, Ganymede and Callisto. Ganymede is the largest moon in the solar system, bigger than Mercury."
+   ],
+   "missions": [
+    [
+     "Juno",
+     "Launched 5 August 2011 on an Atlas V 551 from Cape Canaveral, Florida. Entered orbit around Jupiter on 4 July 2016. It studies the planet’s interior, magnetic field and polar storms, and later its moons."
+    ],
+    [
+     "Galileo",
+     "Launched 18 October 1989 from Space Shuttle Atlantis (mission STS-34). Entered orbit on 7 December 1995, the same day its probe entered the atmosphere. Ended with a planned plunge into Jupiter on 21 September 2003."
+    ],
+    [
+     "Voyager 1 and 2",
+     "Launched 5 September and 20 August 1977 on Titan IIIE-Centaur rockets. Passed Jupiter on 5 March and 9 July 1979."
+    ],
+    [
+     "Pioneer 10",
+     "Launched 2 March 1972 on an Atlas-Centaur. The first spacecraft to visit Jupiter, on 3 December 1973."
+    ],
+    [
+     "Europa Clipper and JUICE",
+     "Europa Clipper launched 14 October 2024 on a Falcon Heavy, and ESA’s JUICE launched 14 April 2023 on an Ariane 5. Both are on their way to study Jupiter’s icy moons."
+    ]
+   ],
+   "feat": "Juno",
+   "feat_rocket": "Atlas V 551",
+   "history": [
+    [
+     "Antiquity",
+     "Jupiter is the brightest planet after Venus and has been recorded for thousands of years."
+    ],
+    [
+     "1610",
+     "Galileo finds four moons circling Jupiter. They show that not everything in the sky goes around Earth."
+    ],
+    [
+     "1831",
+     "The Great Red Spot has been watched continuously since about this time, and possibly earlier."
+    ],
+    [
+     "1973 and 1979",
+     "Pioneer 10 and the Voyagers reveal the cloud bands, volcanoes on Io and a thin ring."
+    ],
+    [
+     "1994",
+     "Pieces of comet Shoemaker-Levy 9 crash into Jupiter, the first impacts seen on another planet."
+    ],
+    [
+     "1995 to 2003",
+     "Galileo orbits Jupiter and drops a probe into the atmosphere."
+    ],
+    [
+     "2016 onward",
+     "Juno looks beneath the clouds and finds clusters of giant cyclones at the poles."
+    ]
+   ],
+   "matters": [
+    "Jupiter holds more than twice the mass of all the other planets combined. Its gravity helped shape the asteroid belt and the paths of comets.",
+    "Europa has an ocean of liquid water under its ice, so the Jupiter system is a major target in the search for life. Planets like Jupiter are also common around other stars, so studying it helps us understand them."
+   ],
+   "real": "5.2 AU, about 778 million km. Sunlight takes about 43 minutes to reach Jupiter.",
+   "scale": "20 km from the Sun on the Drive (the scale asks for 20.5 km).",
+   "images": {
+    "hero": "jupiter-hero",
+    "craft": "jupiter-craft",
+    "rocket": "jupiter-rocket"
+   }
+  },
+  "mars": {
+   "title": "Mars",
+   "short": "Mars",
+   "kicker": "The red planet",
+   "kind": "Terrestrial (rocky)",
+   "au": "1.52 AU (228 million km)",
+   "diameter": "6,779 km",
+   "orbit": "687 Earth days (1.88 years)",
+   "moons": "2: Phobos and Deimos",
+   "model": "18 cm",
+   "drive": "6 km from the Sun",
+   "found": "Known since ancient times",
+   "lead": "Mars is a cold desert world about half the width of Earth. It has the tallest volcano and the largest canyon system known in the solar system, and water once flowed across its surface.",
+   "what": [
+    "Mars is a rocky planet with a thin carbon dioxide atmosphere. A day is about 24 hours and 37 minutes, close to Earth’s, and a year lasts 687 Earth days. Its gravity is about 38 per cent of Earth’s.",
+    "Olympus Mons stands about 22 km high, roughly three times the height of Mount Everest. The Valles Marineris canyon system runs for about 4,000 km, about the width of Australia. The two small moons, Phobos and Deimos, are probably captured asteroids or debris from an ancient impact."
+   ],
+   "missions": [
+    [
+     "Mariner 4",
+     "Launched 28 November 1964 on an Atlas-Agena D. Took the first close-up pictures of Mars in July 1965."
+    ],
+    [
+     "Viking 1 and 2",
+     "Launched 20 August and 9 September 1975 on Titan IIIE-Centaur rockets. Each carried an orbiter and a lander. Viking 1 landed on 20 July 1976 and Viking 2 on 3 September 1976."
+    ],
+    [
+     "Curiosity",
+     "Launched 26 November 2011 on an Atlas V 541 from Cape Canaveral, Florida. Landed in Gale Crater on 6 August 2012 (UTC) and found that the area once had conditions suitable for life."
+    ],
+    [
+     "Perseverance",
+     "Launched 30 July 2020 on an Atlas V 541. Landed in Jezero Crater on 18 February 2021 and is collecting rock samples. Its small helicopter companion, Ingenuity, made the first powered flight on another planet."
+    ]
+   ],
+   "feat": "Curiosity",
+   "feat_rocket": "Atlas V 541",
+   "history": [
+    [
+     "Antiquity",
+     "Mars is known for its red colour and its odd looping path across the sky."
+    ],
+    [
+     "1610",
+     "Galileo views Mars through a telescope for the first time."
+    ],
+    [
+     "1877",
+     "Asaph Hall discovers Phobos and Deimos. In the same year Giovanni Schiaparelli maps channels he calls canali, which fuels ideas of canals on Mars."
+    ],
+    [
+     "1965",
+     "Mariner 4 shows a cratered surface and no canals."
+    ],
+    [
+     "1976",
+     "Viking 1 and 2 land and test the soil for signs of life."
+    ],
+    [
+     "2012 onward",
+     "Curiosity and Perseverance find evidence of ancient lakes and rivers."
+    ]
+   ],
+   "matters": [
+    "Mars once had water, a thicker atmosphere and a warmer climate, and then lost most of them. It is the best place to ask whether life ever began on another world.",
+    "It is also the most likely first destination for people beyond the Moon, and a useful comparison for how planets, including Earth, change over time."
+   ],
+   "real": "1.52 AU on average, about 228 million km. Sunlight takes about 12.7 minutes to reach Mars.",
+   "scale": "6 km from the Sun on the Drive (the scale asks for 6.0 km).",
+   "images": {
+    "hero": "mars-hero",
+    "craft": "mars-craft",
+    "rocket": "mars-rocket"
+   }
+  },
+  "earth": {
+   "title": "Earth & Moon",
+   "short": "Earth and Moon",
+   "kicker": "Our blue home",
+   "kind": "Terrestrial planet and its natural satellite",
+   "au": "1 AU (149.6 million km)",
+   "diameter": "12,742 km",
+   "orbit": "365.25 days. Moon: 27.3 days",
+   "moons": "1: the Moon, 384,400 km away",
+   "model": "Earth 33.5 cm, Moon 9 cm",
+   "drive": "3.9 km from the Sun",
+   "found": "Home. The only planet not named for a god",
+   "lead": "Earth is the only world known to support life. The Moon is the only other world people have visited. On the Drive, the Moon would sit about ten metres from Earth.",
+   "what": [
+    "Earth is a rocky planet with liquid water on about 71 per cent of its surface and an atmosphere of nitrogen and oxygen. It is about 4.5 billion years old.",
+    "The Moon formed after a giant impact early in Earth’s history. It steadies Earth’s tilt, raises the tides and is slowly drifting away, by about 3.8 cm each year."
+   ],
+   "missions": [
+    [
+     "Apollo 8",
+     "Launched 21 December 1968 on a Saturn V from Kennedy Space Center, Florida. The first crewed flight to orbit the Moon. Its crew took the Earthrise photograph on 24 December 1968."
+    ],
+    [
+     "Apollo 11",
+     "Launched 16 July 1969 on a Saturn V. Neil Armstrong and Buzz Aldrin landed on the Moon on 20 July 1969."
+    ],
+    [
+     "Apollo 17",
+     "Launched 7 December 1972 on a Saturn V. Its crew took the Blue Marble photograph on the way to the Moon."
+    ],
+    [
+     "Landsat 1",
+     "Launched 23 July 1972 on a Delta 900 from Vandenberg, California. The first satellite built to study Earth’s land surface, and the start of a record that continues today."
+    ]
+   ],
+   "feat": "Apollo 8",
+   "feat_rocket": "Saturn V",
+   "history": [
+    [
+     "About 240 BC",
+     "Eratosthenes estimates Earth’s size by comparing shadows at two Egyptian cities. His answer is close to the modern value."
+    ],
+    [
+     "1543",
+     "Nicolaus Copernicus publishes a model with the Sun, not Earth, at the centre."
+    ],
+    [
+     "1956",
+     "Clair Patterson dates Earth at about 4.5 billion years using lead in meteorites."
+    ],
+    [
+     "1957",
+     "Sputnik 1 becomes the first artificial satellite."
+    ],
+    [
+     "1968 and 1972",
+     "Earthrise and the Blue Marble show Earth as one small world."
+    ],
+    [
+     "1972 onward",
+     "Landsat and later satellites track forests, farms, water and weather."
+    ]
+   ],
+   "matters": [
+    "Earth is the baseline for everything else in the solar system. We learn about other planets by asking how they differ from home.",
+    "Satellites now give us weather forecasts, bushfire and flood warnings and a long record of climate. Dark skies, like those at Siding Spring, remain one of the best ways to see beyond our own world."
+   ],
+   "real": "1 AU, about 149.6 million km. Sunlight takes about 8 minutes and 20 seconds to reach Earth. The Moon is 384,400 km away.",
+   "scale": "3.9 km from the Sun on the Drive. The Moon would be about 10 m from Earth at this scale.",
+   "images": {
+    "hero": "earth-hero",
+    "craft": "earth-craft",
+    "rocket": "earth-rocket"
+   }
+  },
+  "venus": {
+   "title": "Venus",
+   "short": "Venus",
+   "kicker": "Morning Star and Evening Star",
+   "kind": "Terrestrial (rocky)",
+   "au": "0.72 AU (108 million km)",
+   "diameter": "12,104 km",
+   "orbit": "225 Earth days",
+   "moons": "None",
+   "model": "32 cm",
+   "drive": "2.8 km from the Sun",
+   "found": "Known since ancient times",
+   "lead": "Venus is almost the same size as Earth and is the hottest planet. Its surface is hot enough to melt lead. It outshines every star as the Morning Star or Evening Star.",
+   "what": [
+    "Venus is wrapped in thick clouds of carbon dioxide and sulphuric acid. The pressure at the surface is about 92 times Earth’s, and the temperature is about 465 degrees Celsius.",
+    "A day on Venus lasts 243 Earth days, longer than its 225 day year, and the planet spins backwards compared with most others."
+   ],
+   "missions": [
+    [
+     "Mariner 2",
+     "Launched 27 August 1962 on an Atlas-Agena B. The first spacecraft to make a successful flyby of another planet, on 14 December 1962."
+    ],
+    [
+     "Venera 9",
+     "Launched 8 June 1975 on a Proton rocket. Landed on 22 October 1975 and sent the first photograph from the surface of another planet."
+    ],
+    [
+     "Magellan",
+     "Launched 4 May 1989 from Space Shuttle Atlantis (mission STS-30). Entered orbit on 10 August 1990 and mapped about 98 per cent of the surface by radar. Ended with a planned plunge on 12 October 1994."
+    ],
+    [
+     "Venus Express",
+     "Launched 9 November 2005 on a Soyuz-Fregat from Baikonur. Studied the atmosphere from orbit between April 2006 and December 2014."
+    ],
+    [
+     "Akatsuki",
+     "Japan’s Akatsuki launched 20 May 2010 on an H-IIA rocket and entered orbit around Venus on 7 December 2015."
+    ]
+   ],
+   "feat": "Magellan",
+   "feat_rocket": "Space Shuttle Atlantis",
+   "history": [
+    [
+     "Antiquity",
+     "Many cultures track Venus as it appears at dawn and then at dusk."
+    ],
+    [
+     "1610",
+     "Galileo sees Venus go through phases like the Moon, which supports a Sun-centred solar system."
+    ],
+    [
+     "1761 and 1769",
+     "Transits of Venus across the Sun are timed around the world to measure the distance to the Sun. James Cook sails to Tahiti to watch the 1769 transit, then goes on to chart the east coast of Australia."
+    ],
+    [
+     "1962",
+     "Mariner 2 measures the planet’s heat."
+    ],
+    [
+     "1970 to 1975",
+     "Soviet Venera landers survive on the surface for between a few minutes and about two hours."
+    ],
+    [
+     "1990 to 1994",
+     "Magellan maps almost the whole planet with radar."
+    ]
+   ],
+   "matters": [
+    "Venus shows what a runaway greenhouse effect can do. Studying it helps scientists test their climate models and understand why two similar planets ended up so different.",
+    "It also matters for the search for planets around other stars, since many Earth-sized worlds may be more like Venus than like Earth."
+   ],
+   "real": "0.72 AU, about 108 million km. Sunlight takes about 6 minutes to reach Venus.",
+   "scale": "2.8 km from the Sun on the Drive (the scale asks for 2.8 km).",
+   "images": {
+    "hero": "venus-hero",
+    "craft": "venus-craft",
+    "rocket": "venus-rocket"
+   }
+  },
+  "mercury": {
+   "title": "Mercury",
+   "short": "Mercury",
+   "kicker": "The swiftest planet",
+   "kind": "Terrestrial (rocky)",
+   "au": "0.39 AU (58 million km)",
+   "diameter": "4,879 km",
+   "orbit": "88 Earth days",
+   "moons": "None",
+   "model": "13 cm",
+   "drive": "1.5 km from the Sun",
+   "found": "Known since ancient times",
+   "lead": "Mercury is the smallest planet and the closest to the Sun. It is only about 40 per cent wider than our Moon, and it races around the Sun in 88 days.",
+   "what": [
+    "Mercury has almost no atmosphere, so its temperature swings from about 430 degrees Celsius by day to about minus 180 at night. Its iron core takes up more than 80 per cent of its radius.",
+    "One Mercury day, from sunrise to sunrise, lasts about 176 Earth days, twice as long as its year. Even so, ice has been found in craters near its poles that never see sunlight."
+   ],
+   "missions": [
+    [
+     "Mariner 10",
+     "Launched 3 November 1973 on an Atlas-Centaur. Flew past Mercury on 29 March 1974, 21 September 1974 and 16 March 1975, and imaged about 45 per cent of the surface."
+    ],
+    [
+     "MESSENGER",
+     "Launched 3 August 2004 on a Delta II 7925H from Cape Canaveral, Florida. Orbited Mercury from 18 March 2011, mapped the whole planet and ended with a planned impact on 30 April 2015."
+    ],
+    [
+     "BepiColombo",
+     "A joint ESA and JAXA mission launched 20 October 2018 on an Ariane 5 from Kourou, French Guiana. It entered orbit around Mercury on 21 November 2026. A software fault ended its braking burn early, but the spacecraft is in a stable orbit. Its two science orbiters are due to separate on 9 and 10 December 2026."
+    ]
+   ],
+   "feat": "MESSENGER",
+   "feat_rocket": "Delta II 7925H",
+   "history": [
+    [
+     "Antiquity",
+     "Mercury is seen only near dawn or dusk, and early observers often took it for two different stars."
+    ],
+    [
+     "1631",
+     "Pierre Gassendi watches Mercury cross the face of the Sun, the first transit of Mercury ever observed."
+    ],
+    [
+     "1915",
+     "Albert Einstein’s general relativity explains a small shift in Mercury’s orbit that Newton’s laws could not."
+    ],
+    [
+     "1965",
+     "Radar shows that Mercury turns three times for every two orbits, not once as first thought."
+    ],
+    [
+     "1974 and 1975",
+     "Mariner 10 gives the first close views."
+    ],
+    [
+     "2011 to 2015",
+     "MESSENGER maps the planet and confirms water ice at the poles."
+    ]
+   ],
+   "matters": [
+    "Mercury shows how rocky planets form close to a star, and why its large iron core remains puzzling. It was also an early test of Einstein’s theory.",
+    "BepiColombo will study its magnetic field, surface and the particles streaming from the Sun, which helps us understand space weather."
+   ],
+   "real": "0.39 AU on average, about 58 million km. Sunlight takes about 3 minutes to reach Mercury.",
+   "scale": "1.5 km from the Sun on the Drive (the scale asks for 1.5 km).",
+   "images": {
+    "hero": "mercury-hero",
+    "craft": "mercury-craft",
+    "rocket": "mercury-rocket"
+   }
+  },
+  "sun": {
+   "title": "The Sun",
+   "short": "The Sun",
+   "kicker": "AAT dome, Siding Spring",
+   "kind": "G-type main-sequence star (yellow dwarf)",
+   "au": "Centre of the solar system",
+   "diameter": "1,392,700 km",
+   "orbit": "About 230 million years around the galaxy",
+   "moons": "Eight planets, dwarf planets and countless small bodies",
+   "model": "37 m (the AAT dome itself)",
+   "drive": "You are here",
+   "found": "Always known. Named Sol by the Romans",
+   "lead": "The Sun is the star at the centre of our solar system. On the Drive, the dome of the Anglo-Australian Telescope stands in for it. At this scale the real Sun would be 36.6 metres across, almost exactly the size of the dome.",
+   "what": [
+    "The Sun holds 99.86 per cent of the mass of the solar system. Its surface is about 5,500 degrees Celsius and its core about 15 million. It is about 4.6 billion years old and roughly halfway through its life.",
+    "Every second the Sun turns about four million tonnes of matter into energy by nuclear fusion. That light takes about 8 minutes and 20 seconds to reach Earth."
+   ],
+   "missions": [
+    [
+     "Parker Solar Probe",
+     "Launched 12 August 2018 on a Delta IV Heavy from Cape Canaveral, Florida. The first spacecraft to fly through the Sun’s outer atmosphere, the corona. On 24 December 2024 it passed about 6.1 million km from the surface."
+    ],
+    [
+     "SOHO",
+     "A joint ESA and NASA mission launched 2 December 1995 on an Atlas IIAS. Still watching the Sun from a point 1.5 million km from Earth."
+    ],
+    [
+     "Solar Dynamics Observatory",
+     "Launched 11 February 2010 on an Atlas V 401. It images the Sun every few seconds in many wavelengths, and took the picture on this page."
+    ],
+    [
+     "Solar Orbiter",
+     "An ESA and NASA mission launched 10 February 2020 on an Atlas V 411. It is taking the first views of the Sun’s poles."
+    ]
+   ],
+   "feat": "Parker Solar Probe",
+   "feat_rocket": "Delta IV Heavy",
+   "history": [
+    [
+     "Antiquity",
+     "Every culture has tracked the Sun to mark the day, the seasons and the year."
+    ],
+    [
+     "1610 to 1613",
+     "Galileo and others record sunspots with early telescopes."
+    ],
+    [
+     "1843",
+     "Heinrich Schwabe reports an 11 year cycle in the number of sunspots."
+    ],
+    [
+     "1859",
+     "The Carrington event, the largest solar storm on record, disrupts telegraph systems."
+    ],
+    [
+     "1868",
+     "Helium is first detected in sunlight, before it is found on Earth."
+    ],
+    [
+     "1939",
+     "Hans Bethe works out how fusion powers the Sun."
+    ],
+    [
+     "1974",
+     "The Anglo-Australian Telescope begins work at Siding Spring."
+    ]
+   ],
+   "matters": [
+    "The Sun drives our weather, our seasons and nearly all life on Earth. Its storms can disturb satellites, radio and power grids, so tracking them is practical work.",
+    "At the end of the Drive the dome is a reminder of the scale. From here Saturn is 37 km away, and the nearest other star would be about a million kilometres away on the same model."
+   ],
+   "real": "Earth is 1 AU away, about 149.6 million km. The nearest other star, Proxima Centauri, would be about 1.0 million km from here on this scale.",
+   "scale": "You are here. The AAT dome is the Sun at 1 to 38 million, and 1 AU equals 3.94 km on the Drive.",
+   "images": {
+    "hero": "sun-hero",
+    "craft": "sun-craft",
+    "rocket": "sun-rocket"
+   }
+  }
+ },
+ "boards": [
+  {
+   "slug": "pluto-merriwa",
+   "object": "pluto",
+   "name": "Merriwa",
+   "label": "Merriwa",
+   "note": "On the Golden Highway, in the town",
+   "maps": "Pluto Solar System Drive Merriwa NSW",
+   "lat": -32.1397,
+   "lon": 150.3552,
+   "area": [
+    "Merriwa is a small town on the Golden Highway in the Upper Hunter, between Dunedoo and Denman. Fuel, food and toilets are available in town.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Merriwa"
+  },
+  {
+   "slug": "pluto-bellata",
+   "object": "pluto",
+   "name": "Bellata",
+   "label": "Bellata",
+   "note": "Newell Highway, south of Moree. The northern Pluto board",
+   "maps": "Pluto Solar System Drive Bellata NSW",
+   "lat": -29.9157,
+   "lon": 149.7913,
+   "area": [
+    "Bellata is a small village on the Newell Highway between Narrabri and Moree. This is the northern Pluto board on the Drive.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Bellata (north)"
+  },
+  {
+   "slug": "pluto-dubbo",
+   "object": "pluto",
+   "name": "Dubbo",
+   "label": "Dubbo",
+   "note": "On the southern approach, in the city",
+   "maps": "Pluto Solar System Drive Dubbo NSW",
+   "lat": -32.2479,
+   "lon": 148.6027,
+   "area": [
+    "Dubbo is the largest regional city on the southern approach, on the Macquarie River. It is home to Taronga Western Plains Zoo.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": "objects/photos/pluto-dubbo.svg",
+   "status": "existing",
+   "home_label": "Dubbo",
+   "photo_credit": null
+  },
+  {
+   "slug": "pluto-birriwa-gulgong",
+   "object": "pluto",
+   "name": "Birriwa and Gulgong",
+   "label": "Birriwa / Gulgong",
+   "note": "On the Mudgee approach, between Dunedoo and Gulgong",
+   "maps": "Pluto Solar System Drive Birriwa NSW",
+   "lat": -32.1165,
+   "lon": 149.4662,
+   "area": [
+    "Birriwa is a locality between Dunedoo and Gulgong, in mixed grazing and cropping country on the Mudgee approach.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Birriwa / Gulgong"
+  },
+  {
+   "slug": "pluto-tamworth-westdale",
+   "object": "pluto",
+   "name": "Tamworth",
+   "label": "Tamworth (Westdale)",
+   "note": "Oxley Highway rest area, Westdale",
+   "maps": "Pluto Solar System Drive Tamworth Westdale",
+   "lat": -31.0943,
+   "lon": 150.8798,
+   "area": [
+    "Westdale is just south-west of Tamworth, the largest city on the Oxley Highway approach. Tamworth is known for country music and for the Big Golden Guitar.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Tamworth (Westdale)"
+  },
+  {
+   "slug": "neptune-dunedoo",
+   "object": "neptune",
+   "name": "Dunedoo",
+   "label": "Dunedoo",
+   "note": "On the Golden Highway, in the town",
+   "maps": "Neptune Solar System Drive Dunedoo NSW",
+   "lat": -32.0167,
+   "lon": 149.4,
+   "area": [
+    "Dunedoo is a town on the Castlereagh River in the Warrumbungle Shire, on the Golden Highway between Dubbo and the Hunter Valley.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Dunedoo"
+  },
+  {
+   "slug": "neptune-gunnedah",
+   "object": "neptune",
+   "name": "Gunnedah",
+   "label": "Gunnedah",
+   "note": "Oxley Highway, near the Rural Museum",
+   "maps": "Neptune Solar System Drive Gunnedah NSW",
+   "lat": -31.0238,
+   "lon": 150.2037,
+   "area": [
+    "Gunnedah is a regional town on the Namoi River, in the heart of the Liverpool Plains grain and cattle country. The Gunnedah Rural Museum is close to the Oxley Highway.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": "objects/photos/neptune-gunnedah.svg",
+   "status": "existing",
+   "home_label": "Gunnedah",
+   "photo_credit": null
+  },
+  {
+   "slug": "neptune-bellata",
+   "object": "neptune",
+   "name": "Bellata",
+   "label": "Bellata",
+   "note": "Newell Highway, north of Narrabri",
+   "maps": "Neptune Solar System Drive Bellata NSW",
+   "lat": -29.9157,
+   "lon": 149.7913,
+   "area": [
+    "Bellata is a small village on the Newell Highway between Narrabri and Moree, in broad cropping country.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Bellata"
+  },
+  {
+   "slug": "neptune-gilgandra",
+   "object": "neptune",
+   "name": "Gilgandra",
+   "label": "Gilgandra",
+   "note": "On the southern approach, in the town",
+   "maps": "Neptune Solar System Drive Gilgandra NSW",
+   "lat": -31.7104,
+   "lon": 148.662,
+   "area": [
+    "Gilgandra stands where the Newell and Castlereagh highways meet. In October 1915 it was the starting point of the Coo-ee March, which recruited volunteers on its way to Sydney.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Gilgandra"
+  },
+  {
+   "slug": "neptune-gulgong",
+   "object": "neptune",
+   "name": "Gulgong",
+   "label": "Gulgong",
+   "note": "On the Mudgee approach, in the town",
+   "maps": "Neptune Solar System Drive Gulgong NSW",
+   "lat": -32.3625,
+   "lon": 149.5335,
+   "area": [
+    "Gulgong is a gold rush town with a well-kept historic main street. Its streetscape appeared on the Australian ten dollar note from 1966.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Gulgong"
+  },
+  {
+   "slug": "uranus-coolah",
+   "object": "uranus",
+   "name": "Coolah",
+   "label": "Coolah",
+   "note": "On the Coolah route, in the town",
+   "maps": "Uranus Solar System Drive Coolah NSW",
+   "lat": -31.823,
+   "lon": 149.7205,
+   "area": [
+    "Coolah is a small town in the Warrumbungle Shire, at the foot of Coolah Tops National Park, a high basalt plateau with snow gum forest and waterfalls.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Coolah"
+  },
+  {
+   "slug": "uranus-nombi",
+   "object": "uranus",
+   "name": "Nombi",
+   "label": "Nombi",
+   "note": "Oxley Highway at Goolhi Road",
+   "maps": "Uranus Solar System Drive Nombi NSW",
+   "lat": -31.1818,
+   "lon": 149.7512,
+   "area": [
+    "Nombi is farming country on the Oxley Highway, on the way between Coonabarabran and Gunnedah. The highway is the main road across the northern plains.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Nombi"
+  },
+  {
+   "slug": "uranus-wee-waa",
+   "object": "uranus",
+   "name": "Wee Waa",
+   "label": "Wee Waa",
+   "note": "On the northern approach, in the town",
+   "maps": "Uranus Solar System Drive Wee Waa NSW",
+   "lat": -30.2242,
+   "lon": 149.4402,
+   "area": [
+    "Wee Waa is a cotton-growing town on the Namoi River, about 50 km west of Narrabri. The Australia Telescope Compact Array, a CSIRO radio observatory, is near Narrabri.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Wee Waa"
+  },
+  {
+   "slug": "uranus-tooraweenah",
+   "object": "uranus",
+   "name": "Tooraweenah",
+   "label": "Tooraweenah",
+   "note": "Near Hickeys Falls",
+   "maps": "Uranus Solar System Drive Tooraweenah NSW",
+   "lat": -31.4403,
+   "lon": 148.9094,
+   "area": [
+    "Tooraweenah is a village at the southern edge of the Warrumbungle Range, with Hickeys Falls nearby. Take care on the walking tracks and keep to the marked paths.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Tooraweenah"
+  },
+  {
+   "slug": "uranus-ulan",
+   "object": "uranus",
+   "name": "Ulan",
+   "label": "Ulan",
+   "note": "On the Mudgee approach, in the village",
+   "maps": "Uranus Solar System Drive Ulan NSW",
+   "lat": -32.2805,
+   "lon": 149.7427,
+   "area": [
+    "Ulan is a small village north-east of Mudgee, in coal mining country. Heavy trucks use the road, so take care when pulling over.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Ulan"
+  },
+  {
+   "slug": "saturn-binnaway-road",
+   "object": "saturn",
+   "name": "Binnaway road",
+   "label": "Binnaway road, Warrumbungles Way",
+   "note": "South-east of Coonabarabran, at Deringulla Bridge on the drive’s own route list",
+   "maps": "Saturn Solar System Drive Deringulla Bridge Warrumbungles Way NSW",
+   "lat": -31.388,
+   "lon": 149.3281,
+   "area": [
+    "Binnaway is the nearest town on this road, south-east of Coonabarabran. The road runs through grazing country, with the Warrumbungle Range visible to the west.",
+    "Coonabarabran is the hub of the Drive. All five routes meet there before heading west on Timor Road to Siding Spring Observatory."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Deringulla Bridge (Binnaway road)"
+  },
+  {
+   "slug": "saturn-newell-north",
+   "object": "saturn",
+   "name": "Newell north",
+   "label": "Oxley and Newell Highway rest area",
+   "note": "Just east of Coonabarabran, at the heavy vehicle inspection bay (17932 Oxley Hwy)",
+   "maps": "-31.24820,149.30817",
+   "lat": -31.2482,
+   "lon": 149.30817,
+   "area": [
+    "The Newell Highway is the main north to south freight route through inland New South Wales. North of Coonabarabran it heads towards the Pilliga forest and Narrabri, home of the CSIRO Australia Telescope Compact Array.",
+    "This rest area sits close to town, so it makes an easy stop on the way in or out of Coonabarabran."
+   ],
+   "photo": "objects/photos/saturn-newell-north.svg",
+   "status": "existing",
+   "home_label": "Oxley / Newell Highway rest area",
+   "photo_credit": null
+  },
+  {
+   "slug": "saturn-newell-south",
+   "object": "saturn",
+   "name": "Newell south",
+   "label": "Camkeena Rest Area, Newell Highway",
+   "note": "South of Coonabarabran, on the road towards Tooraweenah",
+   "maps": "Saturn Solar System Drive Camkeena Rest Area Newell Highway NSW",
+   "lat": -31.3692,
+   "lon": 149.2771,
+   "area": [
+    "South of Coonabarabran the Newell Highway passes close to the southern edge of the Warrumbungle Range on its way to Tooraweenah and Gilgandra.",
+    "Rest areas along this stretch are simple pull-offs, so bring water and take care when rejoining the highway."
+   ],
+   "photo": null,
+   "status": "existing",
+   "home_label": "Camkeena Rest Area (Newell Highway south)"
+  },
+  {
+   "slug": "jupiter-timor-road",
+   "object": "jupiter",
+   "name": null,
+   "label": "Timor Road, 7 km west of Coonabarabran",
+   "note": "Shared by all five routes. Right-hand side heading towards Siding Spring",
+   "maps": "Jupiter Solar System Drive Timor Road Coonabarabran",
+   "lat": -31.2742,
+   "lon": 149.2215,
+   "area": [
+    "Timor Road runs west from Coonabarabran towards Warrumbungle National Park and Siding Spring Observatory. Every route on the Drive ends up on it.",
+    "The Warrumbungle area holds Australia’s first International Dark Sky Park, recognised in 2016. Skies here are among the darkest in the country."
+   ],
+   "photo": "objects/photos/jupiter-timor-road.svg",
+   "status": "existing",
+   "home_label": "Timor Road, west of Coonabarabran",
+   "photo_credit": "Google Maps"
+  },
+  {
+   "slug": "mars-timor-road",
+   "object": "mars",
+   "name": null,
+   "label": "Timor Road",
+   "note": "About 15 km past Jupiter, still west of Coonabarabran",
+   "maps": "Mars Solar System Drive Timor Road Coonabarabran",
+   "lat": -31.2736,
+   "lon": 149.1096,
+   "area": [
+    "This stretch of Timor Road is west of Coonabarabran, between the town and the Warrumbungle Range. The inner worlds are close together here, so Earth, Venus and Mercury follow within a few kilometres.",
+    "The Warrumbungle area holds Australia’s first International Dark Sky Park, recognised in 2016."
+   ],
+   "photo": "objects/photos/mars-timor-road.svg",
+   "status": "existing",
+   "home_label": "Timor Road",
+   "photo_credit": "Google Maps"
+  },
+  {
+   "slug": "earth-observatory-road",
+   "object": "earth",
+   "name": null,
+   "label": "Observatory Road",
+   "note": "Turn off Timor Road, about 1.5 km past Mars. Caravans are not advised on the narrow road",
+   "maps": "Earth Solar System Drive Observatory Road Coonabarabran",
+   "lat": -31.2735,
+   "lon": 149.0929,
+   "area": [
+    "Observatory Road leaves Timor Road and climbs towards Siding Spring Observatory. It is narrow and winding in places, so drive slowly and watch for wildlife at dawn and dusk.",
+    "The observatory sits inside the Warrumbungle area, home to Australia’s first International Dark Sky Park."
+   ],
+   "photo": "objects/photos/earth-observatory-road.svg",
+   "status": "existing",
+   "home_label": "Observatory Road",
+   "photo_credit": "Google Maps"
+  },
+  {
+   "slug": "venus-observatory-road",
+   "object": "venus",
+   "name": null,
+   "label": "Observatory Road",
+   "note": "About 2 km past Earth, on the final climb to Siding Spring",
+   "maps": "Venus Solar System Drive Observatory Road Coonabarabran",
+   "lat": -31.2734,
+   "lon": 149.0841,
+   "area": [
+    "This is the final climb to Siding Spring Observatory. The road is narrow and winding, and caravans are not advised.",
+    "Pull off carefully, as the verge is limited. Mercury and the Sun are only a short distance further on."
+   ],
+   "photo": "objects/photos/venus-observatory-road.svg",
+   "status": "existing",
+   "home_label": "Observatory Road",
+   "photo_credit": "Google Maps"
+  },
+  {
+   "slug": "mercury-observatory-road",
+   "object": "mercury",
+   "name": null,
+   "label": "Observatory Road",
+   "note": "About 750 m past Venus, just before the AAT dome",
+   "maps": "Mercury Solar System Drive Observatory Road Coonabarabran",
+   "lat": -31.2734,
+   "lon": 149.0737,
+   "area": [
+    "Mercury is the last billboard before the observatory. It stands close to the boom gate at the top of Observatory Road.",
+    "From here it is a short walk or drive to the AAT dome, which stands in for the Sun."
+   ],
+   "photo": "objects/photos/mercury-observatory-road.svg",
+   "status": "existing",
+   "home_label": "Observatory Road",
+   "photo_credit": null
+  },
+  {
+   "slug": "sun-siding-spring",
+   "object": "sun",
+   "name": null,
+   "label": "Siding Spring Observatory, Warrumbungle National Park",
+   "note": "The 37 m dome of the Anglo-Australian Telescope",
+   "maps": "Siding Spring Observatory Coonabarabran",
+   "lat": -31.2733,
+   "lon": 149.0617,
+   "area": [
+    "Siding Spring Observatory is about 28 km west of Coonabarabran. It is run by the Australian National University and is one of the largest optical astronomy sites in Australia.",
+    "The Anglo-Australian Telescope, with its 3.9 m mirror, has been working here since 1974. Opening arrangements at the observatory change, so check before you travel."
+   ],
+   "photo": "objects/photos/sun-siding-spring.svg",
+   "status": "existing",
+   "home_label": "Siding Spring Observatory",
+   "photo_credit": null
+  }
+ ],
+ "credits": {
+  "saturn-hero": [
+   "Saturn during Equinox",
+   "NASA/JPL/Space Science Institute",
+   "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg"
+  ],
+  "saturn-craft": [
+   "Cassini at Saturn orbit insertion (artist concept)",
+   "NASA/JPL",
+   "https://commons.wikimedia.org/wiki/File:Cassini_Saturn_Orbit_Insertion.jpg"
+  ],
+  "saturn-rocket": [
+   "Titan IVB/Centaur launching Cassini-Huygens, 15 October 1997",
+   "NASA/KSC",
+   "https://commons.wikimedia.org/wiki/File:Titan_IVB_launch_with_Cassini-Huygens_on_Board.jpg"
+  ],
+  "jupiter-hero": [
+   "Jupiter, imaged by Cassini",
+   "NASA/JPL/University of Arizona",
+   "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg"
+  ],
+  "jupiter-craft": [
+   "Juno at Jupiter (artist concept)",
+   "NASA/JPL",
+   "https://commons.wikimedia.org/wiki/File:JUNO_-_PIA13746.jpg"
+  ],
+  "jupiter-rocket": [
+   "Atlas V 551 launching Juno, 5 August 2011",
+   "NASA/Tony Gray and Don Kight",
+   "https://commons.wikimedia.org/wiki/File:Atlas_V_551_launch_with_Juno.jpg"
+  ],
+  "mars-hero": [
+   "Mars with Valles Marineris, from Viking Orbiter images",
+   "NASA/USGS",
+   "https://commons.wikimedia.org/wiki/File:PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg"
+  ],
+  "mars-craft": [
+   "Self-portrait of the Curiosity rover",
+   "NASA/JPL-Caltech/Malin Space Science Systems",
+   "https://commons.wikimedia.org/wiki/File:PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera.jpg"
+  ],
+  "mars-rocket": [
+   "Atlas V 541 launching Curiosity, 26 November 2011",
+   "NASA/Tony Gray and Rick Wetherington",
+   "https://commons.wikimedia.org/wiki/File:MSL_launch_on_a_Atlas_V_541.jpg"
+  ],
+  "earth-hero": [
+   "The Blue Marble, photographed from Apollo 17, 7 December 1972",
+   "NASA/Apollo 17 crew",
+   "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+  ],
+  "earth-craft": [
+   "Earthrise, photographed from Apollo 8, 24 December 1968",
+   "NASA/Bill Anders",
+   "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+  ],
+  "earth-rocket": [
+   "The Apollo 8 Saturn V at Launch Complex 39A",
+   "NASA",
+   "https://commons.wikimedia.org/wiki/File:Apollo_8_Saturn_V_at_twilight.jpg"
+  ],
+  "venus-hero": [
+   "Venus, a global view built from Magellan radar data",
+   "NASA/JPL",
+   "https://commons.wikimedia.org/wiki/File:Venus_globe.jpg"
+  ],
+  "venus-craft": [
+   "Magellan at Venus (artist concept)",
+   "NASA",
+   "https://commons.wikimedia.org/wiki/File:Magellan_-_artist_depiction.jpg"
+  ],
+  "venus-rocket": [
+   "Magellan leaving the payload bay of Space Shuttle Atlantis, 4 May 1989",
+   "NASA/Johnson Space Center",
+   "https://commons.wikimedia.org/wiki/File:Atlantis_and_Magellan_(2).jpg"
+  ],
+  "mercury-hero": [
+   "Mercury in colour, from MESSENGER images",
+   "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+   "https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg"
+  ],
+  "mercury-craft": [
+   "MESSENGER at Mercury (artist concept)",
+   "NASA/JHU APL",
+   "https://commons.wikimedia.org/wiki/File:MESSENGER_-_spacecraft_at_mercury_-_atmercury_lg.jpg"
+  ],
+  "mercury-rocket": [
+   "Delta II launching MESSENGER, 3 August 2004",
+   "NASA/KSC",
+   "https://commons.wikimedia.org/wiki/File:MESSENGER_launch_on_Delta_7925_rocket.jpg"
+  ],
+  "sun-hero": [
+   "The Sun, imaged by the Solar Dynamics Observatory, 19 August 2010",
+   "NASA/SDO (AIA)",
+   "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+  ],
+  "sun-craft": [
+   "Parker Solar Probe near the Sun (artist concept)",
+   "NASA/Johns Hopkins APL/Steve Gribben",
+   "https://commons.wikimedia.org/wiki/File:Parker_Solar_Probe.jpg"
+  ],
+  "sun-rocket": [
+   "Delta IV Heavy launching Parker Solar Probe, 12 August 2018",
+   "NASA/Bill Ingalls",
+   "https://commons.wikimedia.org/wiki/File:Parker_Solar_Probe_Launch_(NHQ201808120013).jpg"
+  ],
+  "uranus-hero": [
+   "Uranus, imaged by Voyager 2 in January 1986",
+   "NASA/JPL-Caltech",
+   "https://commons.wikimedia.org/wiki/File:Uranus2.jpg"
+  ],
+  "neptune-hero": [
+   "Neptune, imaged by Voyager 2 in August 1989",
+   "NASA/JPL",
+   "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg"
+  ],
+  "pluto-hero": [
+   "Pluto in true colour, imaged by New Horizons on 14 July 2015",
+   "NASA/Johns Hopkins APL/Southwest Research Institute",
+   "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+  ],
+  "voyager-craft": [
+   "The Voyager spacecraft",
+   "NASA/JPL",
+   "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg"
+  ],
+  "voyager-rocket": [
+   "A Titan IIIE-Centaur with Voyager 1 (Voyager 2 launched on the same type of rocket)",
+   "NASA",
+   "https://commons.wikimedia.org/wiki/File:Titan_3E_with_Voyager_1.jpg"
+  ],
+  "newhorizons-craft": [
+   "New Horizons (artist concept)",
+   "NASA/Joseph Olmsted (STScI)",
+   "https://commons.wikimedia.org/wiki/File:Artist%27s_Illustration_of_New_Horizons_Spacecraft_(2021-001).png"
+  ],
+  "newhorizons-rocket": [
+   "Atlas V 551 launching New Horizons, 19 January 2006",
+   "NASA/Ken Thornsley",
+   "https://commons.wikimedia.org/wiki/File:Atlas_V_551_launches_with_New_Horizons.jpg"
+  ]
+ }
+}

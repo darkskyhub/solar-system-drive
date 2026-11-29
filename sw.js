@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261129a";
+const CACHE = "solar-system-drive-v20261129d";
 
 const SHELL = [
   "",
@@ -25,6 +25,30 @@ const SHELL = [
   "objects/venus-observatory-road",
   "objects/mercury-observatory-road",
   "objects/sun-siding-spring",
+  "objects/pluto-merriwa",
+  "objects/pluto-bellata",
+  "objects/pluto-dubbo",
+  "objects/pluto-birriwa-gulgong",
+  "objects/pluto-tamworth-westdale",
+  "objects/neptune-dunedoo",
+  "objects/neptune-gunnedah",
+  "objects/neptune-bellata",
+  "objects/neptune-gilgandra",
+  "objects/neptune-gulgong",
+  "objects/uranus-coolah",
+  "objects/uranus-nombi",
+  "objects/uranus-wee-waa",
+  "objects/uranus-tooraweenah",
+  "objects/uranus-ulan",
+  "objects/photos/thumbs/pluto-dubbo.svg",
+  "objects/photos/thumbs/neptune-gunnedah.svg",
+  "objects/photos/thumbs/saturn-newell-north.svg",
+  "objects/photos/thumbs/jupiter-timor-road.svg",
+  "objects/photos/thumbs/mars-timor-road.svg",
+  "objects/photos/thumbs/earth-observatory-road.svg",
+  "objects/photos/thumbs/venus-observatory-road.svg",
+  "objects/photos/thumbs/mercury-observatory-road.svg",
+  "objects/photos/thumbs/sun-siding-spring.svg",
   "park",
   "country",
   "tips",
@@ -53,16 +77,16 @@ const STATIC_FILES = [
   "images/aat-day.jpg",
   "images/aat-night.png",
   "images/aat-guests.png",
-  "images/pluto.png",
-  "images/neptune.png",
+  "objects/photos/pluto-dubbo.svg",
+  "objects/photos/neptune-gunnedah.svg",
   "images/uranus.png",
-  "images/saturn.png",
-  "images/jupiter.png",
-  "images/mars.png",
-  "images/earth.png",
-  "images/venus.png",
-  "images/mercury.png",
-  "images/sun-board.png",
+  "objects/photos/saturn-newell-north.svg",
+  "objects/photos/jupiter-timor-road.svg",
+  "objects/photos/mars-timor-road.svg",
+  "objects/photos/earth-observatory-road.svg",
+  "objects/photos/venus-observatory-road.svg",
+  "objects/photos/mercury-observatory-road.svg",
+  "objects/photos/sun-siding-spring.svg",
 ];
 
 function scopeUrl() {
@@ -191,10 +215,28 @@ self.addEventListener("fetch", (event) => {
   // Do not intercept page navigations. Let the browser handle redirects
   // (GitHub Pages trailing-slash 301s) so the installed app does not fail.
   const isNavigate = req.mode === "navigate" || req.destination === "document";
-  if (isNavigate) return;
+  if (isNavigate) {
+    // Network first so redirects and fresh pages work as before; fall back to the cached page when offline.
+    event.respondWith(navigateWithFallback(req));
+    return;
+  }
 
   event.respondWith(cacheFirst(req));
 });
+
+async function navigateWithFallback(req) {
+  try {
+    return await fetch(req);
+  } catch (error) {
+    const path = new URL(req.url).pathname;
+    const withSlash = path.endsWith("/") ? path : `${path}/`;
+    const cached =
+      (await caches.match(req, { ignoreSearch: true })) ||
+      (await caches.match(new URL(withSlash, self.location.origin).href, { ignoreSearch: true })) ||
+      (await caches.match(abs("offline.html")));
+    return cached || Response.error();
+  }
+}
 
 async function cacheFirst(req) {
   const cached = await caches.match(req, { ignoreSearch: true });
