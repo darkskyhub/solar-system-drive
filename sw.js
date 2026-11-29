@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261012b";
+const CACHE = "solar-system-drive-v20261129a";
 
 const SHELL = [
   "",
@@ -15,6 +15,16 @@ const SHELL = [
   "journey/venus",
   "journey/mercury",
   "journey/sun",
+  "objects",
+  "objects/saturn-binnaway-road",
+  "objects/saturn-newell-north",
+  "objects/saturn-newell-south",
+  "objects/jupiter-timor-road",
+  "objects/mars-timor-road",
+  "objects/earth-observatory-road",
+  "objects/venus-observatory-road",
+  "objects/mercury-observatory-road",
+  "objects/sun-siding-spring",
   "park",
   "country",
   "tips",
