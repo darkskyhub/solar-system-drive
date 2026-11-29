@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261129b";
+const CACHE = "solar-system-drive-v20261129c";
 
 const SHELL = [
   "",
@@ -25,6 +25,21 @@ const SHELL = [
   "objects/venus-observatory-road",
   "objects/mercury-observatory-road",
   "objects/sun-siding-spring",
+  "objects/pluto-merriwa",
+  "objects/pluto-bellata",
+  "objects/pluto-dubbo",
+  "objects/pluto-birriwa-gulgong",
+  "objects/pluto-tamworth-westdale",
+  "objects/neptune-dunedoo",
+  "objects/neptune-gunnedah",
+  "objects/neptune-bellata",
+  "objects/neptune-gilgandra",
+  "objects/neptune-gulgong",
+  "objects/uranus-coolah",
+  "objects/uranus-nombi",
+  "objects/uranus-wee-waa",
+  "objects/uranus-tooraweenah",
+  "objects/uranus-ulan",
   "park",
   "country",
   "tips",
@@ -191,10 +206,28 @@ self.addEventListener("fetch", (event) => {
   // Do not intercept page navigations. Let the browser handle redirects
   // (GitHub Pages trailing-slash 301s) so the installed app does not fail.
   const isNavigate = req.mode === "navigate" || req.destination === "document";
-  if (isNavigate) return;
+  if (isNavigate) {
+    // Network first so redirects and fresh pages work as before; fall back to the cached page when offline.
+    event.respondWith(navigateWithFallback(req));
+    return;
+  }
 
   event.respondWith(cacheFirst(req));
 });
+
+async function navigateWithFallback(req) {
+  try {
+    return await fetch(req);
+  } catch (error) {
+    const path = new URL(req.url).pathname;
+    const withSlash = path.endsWith("/") ? path : `${path}/`;
+    const cached =
+      (await caches.match(req, { ignoreSearch: true })) ||
+      (await caches.match(new URL(withSlash, self.location.origin).href, { ignoreSearch: true })) ||
+      (await caches.match(abs("offline.html")));
+    return cached || Response.error();
+  }
+}
 
 async function cacheFirst(req) {
   const cached = await caches.match(req, { ignoreSearch: true });
