@@ -1,7 +1,6 @@
 # Solar System Drive
 
 Public door: https://darkskyhub.github.io/solar-system-drive/
-Live edit host: https://clear-cloud-eagle-lake.grok.me/
 
 The public door is the app. It is not an iframe.
 
