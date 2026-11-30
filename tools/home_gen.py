@@ -53,7 +53,7 @@ def tree():
         el('h1','mt-3 text-5xl leading-[0.95] sm:text-7xl','Solar System Drive'),
         el('p','mt-3 max-w-xl text-base text-muted-foreground','Tap a world to read its card and find its board. The Sun is at Siding Spring Observatory, and every kilometre you drive is 38 million kilometres of space.'),
         el('div','mt-6 max-w-xl',near_btn,
-           el('p','mt-2 text-xs text-muted-foreground','Uses your device’s location, on this device only. Nothing is sent anywhere.'),
+           el('p','mt-2 text-xs text-muted-foreground','Uses your device’s location, on this device only. Your location is not sent anywhere.'),
            el('div','home-out mt-4 rounded-xl bg-card px-4 py-4 text-sm shadow-[var(--shadow-border)]',**{'id':'near-out','aria-live':'polite'}))),
      el('section','mx-auto max-w-6xl px-4 pt-8 pb-10 sm:px-6',
         el('h2','text-3xl','The planets'),
