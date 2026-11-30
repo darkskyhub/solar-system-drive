@@ -1155,7 +1155,7 @@
    "photo": "objects/photos/jupiter-timor-road.svg",
    "status": "existing",
    "home_label": "Timor Road, west of Coonabarabran",
-   "photo_credit": "Google Maps"
+   "photo_credit": null
   },
   {
    "slug": "mars-timor-road",
@@ -1173,7 +1173,7 @@
    "photo": "objects/photos/mars-timor-road.svg",
    "status": "existing",
    "home_label": "Timor Road",
-   "photo_credit": "Google Maps"
+   "photo_credit": null
   },
   {
    "slug": "earth-observatory-road",
@@ -1191,7 +1191,7 @@
    "photo": "objects/photos/earth-observatory-road.svg",
    "status": "existing",
    "home_label": "Observatory Road",
-   "photo_credit": "Google Maps"
+   "photo_credit": null
   },
   {
    "slug": "venus-observatory-road",
@@ -1209,7 +1209,7 @@
    "photo": "objects/photos/venus-observatory-road.svg",
    "status": "existing",
    "home_label": "Observatory Road",
-   "photo_credit": "Google Maps"
+   "photo_credit": null
   },
   {
    "slug": "mercury-observatory-road",
