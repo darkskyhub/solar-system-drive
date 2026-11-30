@@ -1,4 +1,10 @@
-const CACHE = "solar-system-drive-v20261130b";
+const CACHE = "solar-system-drive-v20261130c";
+const CACHE_PREFIX = "solar-system-drive-"; // only ever touch this app's own caches
+
+async function matchOwn(request, options) {
+  const cache = await caches.open(CACHE);
+  return cache.match(request, options);
+}
 
 const SHELL = [
   "",
@@ -200,7 +206,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
       const keys = await caches.keys();
-      await Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)));
+      await Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE).map((key) => caches.delete(key)));
       await self.clients.claim();
     })(),
   );
@@ -232,15 +238,15 @@ async function navigateWithFallback(req) {
     const path = new URL(req.url).pathname;
     const withSlash = path.endsWith("/") ? path : `${path}/`;
     const cached =
-      (await caches.match(req, { ignoreSearch: true })) ||
-      (await caches.match(new URL(withSlash, self.location.origin).href, { ignoreSearch: true })) ||
-      (await caches.match(abs("offline.html")));
+      (await matchOwn(req, { ignoreSearch: true })) ||
+      (await matchOwn(new URL(withSlash, self.location.origin).href, { ignoreSearch: true })) ||
+      (await matchOwn(abs("offline.html")));
     return cached || Response.error();
   }
 }
 
 async function cacheFirst(req) {
-  const cached = await caches.match(req, { ignoreSearch: true });
+  const cached = await matchOwn(req, { ignoreSearch: true });
   if (cached) return cached;
   try {
     const res = await fetch(req);
