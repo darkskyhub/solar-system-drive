@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261130d";
+const CACHE = "solar-system-drive-v20261204a";
 const CACHE_PREFIX = "solar-system-drive-"; // only ever touch this app's own caches
 
 async function matchOwn(request, options) {
