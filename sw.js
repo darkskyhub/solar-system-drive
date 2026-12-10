@@ -1,4 +1,4 @@
-const CACHE = "solar-system-drive-v20261204a";
+const CACHE = "solar-system-drive-v20261210a";
 const CACHE_PREFIX = "solar-system-drive-"; // only ever touch this app's own caches
 
 async function matchOwn(request, options) {
@@ -63,6 +63,7 @@ const SHELL = [
 
 const STATIC_FILES = [
   "manifest.webmanifest",
+  "install-app.js",
   "favicon.svg",
   "favicon-32.png",
   "apple-touch-icon.png",
